@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--ink:#1a1a1a;--muted:#6b6b6b;--accent:#c8a97e;--bg:#f9f7f4;--card:#fff;--br:#e8e4de}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 4rem;border-bottom:1px solid var(--br)}
+  .logo{font-family:'Playfair Display',serif;font-size:1.3rem}
+  nav ul{list-style:none;display:flex;gap:2rem}
+  nav a{text-decoration:none;color:var(--muted);font-size:.9rem;transition:.2s}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:6rem 4rem 4rem;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+  .hero h1{font-family:'Playfair Display',serif;font-size:3.5rem;line-height:1.15;margin-bottom:1.2rem}
+  .hero h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);line-height:1.7;font-size:1.05rem;max-width:380px;margin-bottom:2rem}
+  .btns{display:flex;gap:1rem}
+  .btn{padding:.75rem 1.8rem;border-radius:40px;font-size:.9rem;cursor:pointer;border:1.5px solid var(--ink);text-decoration:none;font-family:'DM Sans',sans-serif;transition:.2s}
+  .fill{background:var(--ink);color:#fff}.fill:hover{background:#333}
+  .out{color:var(--ink)}.out:hover{background:var(--ink);color:#fff}
+  .avatar{width:100%;max-width:320px;aspect-ratio:1;border-radius:30px;background:linear-gradient(135deg,#e8d5c4,#c4b5a5);display:flex;align-items:center;justify-content:center;font-size:6rem;justify-self:end}
+  .sec{padding:5rem 4rem;max-width:1100px;margin:0 auto}
+  .label{font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:.5rem}
+  .sec h2{font-family:'Playfair Display',serif;font-size:2.2rem;margin-bottom:2rem}
+  .tags{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:3rem}
+  .tag{padding:.45rem 1.1rem;border:1px solid var(--br);border-radius:30px;font-size:.85rem;color:var(--muted);background:var(--card)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .card{background:var(--card);border:1px solid var(--br);border-radius:16px;padding:1.6rem;transition:.2s;cursor:pointer}
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.07)}
+  .ctag{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:.5rem}
+  .card h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:.5rem}
+  .card p{font-size:.85rem;color:var(--muted);line-height:1.6}
+  .cta{background:var(--ink);color:#fff;padding:4rem;text-align:center}
+  .cta h2{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:.8rem}
+  .cta p{color:#aaa;margin-bottom:2rem}
+  .cta a{background:var(--accent);color:var(--ink);padding:.8rem 2.2rem;border-radius:40px;text-decoration:none;font-weight:500}
+  footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.8rem;border-top:1px solid var(--br)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Alex M.</div>
+  <ul>
+    <li><a href="#">Work</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+<div class="hero">
+  <div>
+    <h1>Design that <span>speaks</span> for itself.</h1>
+    <p>I'm a product designer & developer crafting clean, purposeful digital experiences that connect people with ideas.</p>
+    <div class="btns">
+      <a class="btn fill" href="#">View Work</a>
+      <a class="btn out" href="#">About Me</a>
+    </div>
+  </div>
+  <div class="avatar">🧑‍💻</div>
+</div>
+<div class="sec">
+  <div class="label">Expertise</div>
+  <h2>What I bring</h2>
+  <div class="tags">
+    <span class="tag">UI/UX Design</span><span class="tag">React</span><span class="tag">TypeScript</span>
+    <span class="tag">Figma</span><span class="tag">Node.js</span><span class="tag">Motion Design</span>
+    <span class="tag">Design Systems</span><span class="tag">Accessibility</span><span class="tag">Branding</span>
+  </div>
+  <div class="label">Selected Work</div>
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><div class="ctag">Web App</div><h3>Orion Dashboard</h3><p>Analytics platform redesign with real-time data visualization for 50k+ users.</p></div>
+    <div class="card"><div class="ctag">Mobile</div><h3>Bloom Finance</h3><p>Personal finance app focused on mindful spending habits and savings goals.</p></div>
+    <div class="card"><div class="ctag">Branding</div><h3>Strata Studio</h3><p>Full brand identity and website for an architecture firm in Copenhagen.</p></div>
+  </div>
+</div>
+<div class="cta">
+  <h2>Let's build something great.</h2>
+  <p>Open to freelance projects and full-time opportunities.</p>
+  <a href="mailto:hello@alexm.design">Say hello →</a>
+</div>
+<footer>© 2026 Alex M. — Designed with care.</footer>
+</body>
+</html>
